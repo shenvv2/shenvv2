@@ -1,0 +1,203 @@
+{
+ "key": "713e31a4",
+ "stars": 0,
+ "contributions": 20,
+ "repos": 6,
+ "followers": 0,
+ "languages": [
+  [
+   "TypeScript",
+   313220
+  ],
+  [
+   "CSS",
+   9826
+  ],
+  [
+   "JavaScript",
+   5778
+  ],
+  [
+   "HTML",
+   536
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 28,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 2
+ },
+ "pins": [
+  {
+   "name": "sakura-flasher",
+   "url": "https://github.com/shenvv2/sakura-flasher",
+   "text": "Sakura Flasher — anime/manga styled Xiaomi/Redmi/POCO flashing & backup tool (Fastboot Tools, Custom ROM, Backup Kernel)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "custom-rom",
+    "electron",
+    "fastboot",
+    "react",
+    "typescript",
+    "xiaomi"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "shenvv2",
+   "url": "https://github.com/shenvv2/shenvv2",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "F1-Kernel",
+   "url": "https://github.com/shenvv2/F1-Kernel",
+   "text": "Overclocked NoGravityKernel for Pocophone F1 [FORCE-PUSH-ALERT]",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "miatoll-kernel-builder",
+   "url": "https://github.com/shenvv2/miatoll-kernel-builder",
+   "text": "GitHub Actions workflow to build Xiaomi Miatoll (SM6250) kernel with custom kernel name and performance presets",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "miatoll_neko-kernel",
+   "url": "https://github.com/shenvv2/miatoll_neko-kernel",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "about-venzzu-miatoll",
+   "url": "https://github.com/shenvv2/about-venzzu-miatoll",
+   "text": "Personal Github Profile Readme",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "sakura-flasher",
+   "url": "https://github.com/shenvv2/sakura-flasher",
+   "text": "Sakura Flasher — anime/manga styled Xiaomi/Redmi/POCO flashing & backup tool (Fastboot Tools, Custom ROM, Backup Kernel)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "custom-rom",
+    "electron",
+    "fastboot",
+    "react",
+    "typescript",
+    "xiaomi"
+   ]
+  }
+ ]
+}
