@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "login": "shenvv2",
+  "seed": "#2BB3C0",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "projects",
+    "socials"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "shenvv2",
+    "subtitle": "I build interfaces and small useful tools, Kernel, And Manager",
+    "typing": true,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Indonesian"
+      },
+      {
+        "icon": "desktop_windows",
+        "label": "Im Love Nakano Itsuki So MUCH"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python · Rust · JS"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer and designer"
+      },
+      {
+        "icon": "code",
+        "label": "Mostly frontend"
+      },
+      {
+        "icon": "backup_table",
+        "label": "Backend Lovers"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          }
+        ]
+      },
+      {
+        "title": "Framework",
+        "items": [
+          {
+            "icon": "brand:laravel",
+            "label": "Laravel Rust"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Dock"
+          },
+          {
+            "icon": "brand:jinja",
+            "label": "ElysiaJS"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "tiny-weather"
+    ],
+    "overrides": {
+      "dotfiles": {},
+      "pixel-garden": {
+        "text": "MikoSU Manager Development",
+        "shape": "soft"
+      }
+    },
+    "empty": "No description yegggt.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/@vithdc"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": []
+  }
+}
