@@ -8,18 +8,17 @@
   "iconFill": true,
   "order": [
     "hero",
-    "socials",
     "about",
+    "socials",
     "stack",
-    "projects",
     "stats",
     "streak",
     "wave",
-    "buttons"
+    "buttons",
+    "projects"
   ],
   "hidden": [
-    "projects",
-    "socials"
+    "projects"
   ],
   "hero": {
     "greeting": "Hi, I'm",
