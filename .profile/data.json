@@ -1,8 +1,8 @@
 {
- "key": "7dc850eb",
+ "key": "f68f4363",
  "stars": 0,
- "contributions": 21,
- "repos": 6,
+ "contributions": 17,
+ "repos": 5,
  "followers": 0,
  "languages": [
   [
@@ -137,7 +137,7 @@
  ],
  "streak": {
   "current": 0,
-  "longest": 2
+  "longest": 1
  },
  "pins": [
   {
@@ -192,15 +192,6 @@
    "fork": true,
    "stars": 0,
    "language": "C",
-   "topics": []
-  },
-  {
-   "name": "about-venzzu-miatoll",
-   "url": "https://github.com/shenvv2/about-venzzu-miatoll",
-   "text": "Personal Github Profile Readme",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   },
   {
